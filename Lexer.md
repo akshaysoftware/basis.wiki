@@ -1,5 +1,3 @@
-# Lexer
-
 The lexer performs a single forward scan over the input source string and produces a flat `std::vector<Token>` for the parser. It skips whitespace/comments (`\\` in Bloch), normalises tokens, and throws a `BlochError` when it encounters malformed literals, such as forgetting the `f` or `b` suffixes from `float` and `bit` literals.
 
 ## Responsibilities
