@@ -2,7 +2,7 @@ Welcome to the Bloch language developer knowledge base. These pages equip new co
 
 ## How to Use This Space
 
-- **Start with [Getting Started](getting_started.md)** for environment setup, project layout, and contribution workflows.
+- **Start with [Getting Started](https://github.com/bloch-labs/bloch/wiki/Getting-Started)** for environment setup, project layout, and contribution workflows.
 - **Explore the [Architecture](architecture/overview.md)** section for system-wide concepts.
 - **Dive into individual [Components](components/)** to understand the implementation details of the lexer, parser, type system, runtime, and tooling layers.
 - **Review [CI/CD](cicd/overview.md)** to follow the quality gates and branching strategy that keep Bloch stable.
