@@ -2,7 +2,7 @@ Detailed documentation for each major subsystem in the Bloch toolchain.
 
 - [Lexer](lexer.md)
 - [Parser](parser.md)
-- [Abstract Syntax Tree](ast.md)
+- [Abstract Syntax Tree](https://github.com/bloch-labs/bloch/wiki/Abstract-Syntax-Tree-(AST))
 - [Type System](type_system.md)
 - [Semantic Analysis](semantic_analysis.md)
 - [Runtime](runtime.md)
