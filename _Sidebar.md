@@ -1,6 +1,6 @@
 - [Home](https://github.com/bloch-labs/bloch/wiki/Bloch-Developer-Documentation)
 - [Getting Started](https://github.com/bloch-labs/bloch/wiki/Getting-Started)
-- [Architecture](architecture/README.md)
+- [Architecture](https://github.com/bloch-labs/bloch/wiki/Architecture)
   - [Overview](architecture/overview.md)
 - [Components](components/README.md)
   - [AST](components/ast.md)
