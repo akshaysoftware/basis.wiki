@@ -1,4 +1,4 @@
-- [Home](README.md)
+- [Home](https://github.com/bloch-labs/bloch/wiki/Bloch-Developer-Documentation)
 - [Getting Started](getting_started.md)
 - [Architecture](architecture/README.md)
   - [Overview](architecture/overview.md)
