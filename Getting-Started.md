@@ -88,6 +88,6 @@ By default a single-shot run prints `echo()` output immediately; multi-shot runs
 
 ## 5. Next Steps
 
-- Read the [Architecture Overview](architecture/overview.md) for the full pipeline.
+- Read the [Architecture Overview](https://github.com/bloch-labs/bloch/wiki/Architecture) for the full pipeline.
 - Dive into [Component Guides](components/README.md) for subsystem internals.
 - Check the [Roadmap](roadmap.md) and [Upcoming Designs](upcoming/README.md) if you plan to work on future-facing features.
