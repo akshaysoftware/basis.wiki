@@ -5,7 +5,7 @@
 - [Components](https://github.com/bloch-labs/bloch/wiki/Components)
   - [Lexer](components/lexer.md)
   - [Parser](components/parser.md)
-  - [AST](https://github.com/bloch-labs/bloch/wiki/Abstract-Syntax-Tree-(AST))
+  - [Abstract Syntax Tree](https://github.com/bloch-labs/bloch/wiki/Abstract-Syntax-Tree-(AST))
   - [Runtime](components/runtime.md)
   - [Semantic Analysis](components/semantic_analysis.md)
   - [Tooling](components/tooling.md)
