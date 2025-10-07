@@ -1,7 +1,7 @@
 Detailed documentation for each major subsystem in the Bloch toolchain.
 
-- [Lexer](lexer.md)
-- [Parser](parser.md)
+- [Lexer](https://github.com/bloch-labs/bloch/wiki/Lexer)
+- [Parser](https://github.com/bloch-labs/bloch/wiki/Parser)
 - [Abstract Syntax Tree](https://github.com/bloch-labs/bloch/wiki/Abstract-Syntax-Tree-(AST))
 - [Type System](type_system.md)
 - [Semantic Analysis](semantic_analysis.md)
