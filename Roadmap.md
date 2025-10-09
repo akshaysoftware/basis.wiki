@@ -2,7 +2,7 @@ The roadmap highlights planned language milestones beyond Bloch v1.0.0.
 
 ## v1.1.0 — Class System Foundations
 
-- Introduce user-defined classes with constructor/destructor semantics backed by the managed memory design in [upcoming/memory_model.md](upcoming/memory_model.md).
+- Introduce user-defined classes with constructor/destructor semantics backed by the managed memory design in [Managed Memory Model](https://github.com/bloch-labs/bloch/wiki/Managed-Memory-Model).
 - Extend the parser, type system, and runtime to handle heap-allocated objects while preserving `@tracked` guarantees for quantum data.
 - Add developer tooling for class debugging (pretty-printers, AST visitors) and grow the test matrix with object-oriented scenarios.
 
