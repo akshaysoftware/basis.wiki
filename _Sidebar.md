@@ -14,4 +14,4 @@
   - [Overview](https://github.com/bloch-labs/bloch/wiki/CI-CD-&-Branching-Overview)
 - [Roadmap](https://github.com/bloch-labs/bloch/wiki/Roadmap)
 - [Upcoming](https://github.com/bloch-labs/bloch/wiki/Upcoming)
-  - [Memory Model](upcoming/memory_model.md)
+  - [Memory Model](https://github.com/bloch-labs/bloch/wiki/Managed-Memory-Model)
