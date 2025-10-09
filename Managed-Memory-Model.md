@@ -1,4 +1,4 @@
-# Bloch Memory Model and Runtime Ownership Protocol
+This page highlights an active design proposal for implementing a managed memory model and runtime ownership protocol.
 
 ## Current Behaviour and Constraints
 - **Stack-oriented execution:** Today Bloch evaluates functions within an interpreter that allocates locals in contiguous stack frames. Classical scalars, fixed-size arrays, and quantum handles live entirely in stack slots and are reclaimed on function exit. There is no persistent heap object model and no class system yet.
