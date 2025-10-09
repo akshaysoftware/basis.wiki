@@ -12,6 +12,6 @@
   - [Type System](https://github.com/bloch-labs/bloch/wiki/Type-System)
 - [CI/CD](https://github.com/bloch-labs/bloch/wiki/CI-CD)
   - [Overview](https://github.com/bloch-labs/bloch/wiki/CI-CD-&-Branching-Overview)
-- [Roadmap](roadmap.md)
-- [Upcoming](upcoming/README.md)
+- [Roadmap](https://github.com/bloch-labs/bloch/wiki/Roadmap)
+- [Upcoming](https://github.com/bloch-labs/bloch/wiki/Upcoming)
   - [Memory Model](upcoming/memory_model.md)
