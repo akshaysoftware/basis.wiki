@@ -11,4 +11,4 @@ Welcome to the Bloch language developer knowledge base. These pages equip new co
 Each page links back to source files and tests so you can map documentation to code quickly.
 
 ## Errors 
-If you find any mistakes/typos/errors in this wiki then please raise an issue!
+If you find any mistakes/typos/errors in this wiki then please [raise an issue](https://github.com/bloch-labs/bloch/issues)!
