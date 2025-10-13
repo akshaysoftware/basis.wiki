@@ -9,3 +9,6 @@ Welcome to the Bloch language developer knowledge base. These pages equip new co
 - **Check the [Roadmap](https://github.com/bloch-labs/bloch/wiki/Roadmap)** for planned features, then browse **[Upcoming](upcoming/)** for active architecture and design notes.
 
 Each page links back to source files and tests so you can map documentation to code quickly.
+
+## Errors 
+If you find any mistakes/typos/errors in this wiki then please raise an issue!
