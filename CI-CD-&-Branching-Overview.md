@@ -16,7 +16,6 @@ graph TD
     D -->|promote| RV[release-v1.0.1]
     RV -->|tag scripts/tag.sh| RC[v1.0.1-rc.1]
 ```
-
 ## Pull Request Checks (`.github/workflows/pr-checks.yaml`)
 
 1. **Branch Policy** — Validates branch names and PR titles against the enforced `type/issue` + Conventional Commit schema.
