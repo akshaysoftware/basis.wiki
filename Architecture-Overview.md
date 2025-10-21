@@ -7,7 +7,7 @@ flowchart LR
     Parser --> AST[Program AST]
     AST --> Semantics
     Semantics --> Runtime
-    Runtime --> Simulator[QasmSimulator]
+    Runtime --> Simulator[QuantumExecutor]
 ```
 
 ## Design Principles
