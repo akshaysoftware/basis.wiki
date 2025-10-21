@@ -1,7 +1,7 @@
 - [Home](https://github.com/bloch-labs/bloch/wiki)
 - [Getting Started](https://github.com/bloch-labs/bloch/wiki/Getting-Started)
 - [Architecture](https://github.com/bloch-labs/bloch/wiki/Architecture)
-  - [Overview](architecture/overview.md)
+  - [Overview](https://github.com/bloch-labs/bloch/wiki/Architecture-Overview)
 - [Components](https://github.com/bloch-labs/bloch/wiki/Components)
   - [Lexer](https://github.com/bloch-labs/bloch/wiki/Lexer)
   - [Parser](https://github.com/bloch-labs/bloch/wiki/Parser)
