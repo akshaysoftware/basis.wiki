@@ -2,7 +2,7 @@
 - [Getting Started](https://github.com/bloch-labs/bloch/wiki/Getting-Started)
 - [Architecture](https://github.com/bloch-labs/bloch/wiki/Architecture)
   - [Overview](https://github.com/bloch-labs/bloch/wiki/Architecture-Overview)
-  - [Feature Flags](https:/github.com/bloch-labs/bloch/wiki/Feature-Flags)
+  - [Feature Flags](https://github.com/bloch-labs/bloch/wiki/Feature-Flags)
 - [Components](https://github.com/bloch-labs/bloch/wiki/Components)
   - [Lexer](https://github.com/bloch-labs/bloch/wiki/Lexer)
   - [Parser](https://github.com/bloch-labs/bloch/wiki/Parser)
